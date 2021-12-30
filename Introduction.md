@@ -1,4 +1,4 @@
-# Name & adress: Keerti-Hubli | Nidhi-Hubli | Sourabh-Hubli |
+# Name & adress: Keerti-Hubli | Nidhi-Hubli | Sourabh-Hubli | Vineet-Belgavi
 ## Photos: 
-## Hobbies\Intrests: Singing | 
-## Branch: Civil Engineering | Biotechnology | Mechanical Engineering |
+## Hobbies\Intrests: Singing | singing | gaming | Playing cricket
+## Branch: Civil Engineering | Biotechnology | Mechanical Engineering | Biotechnology
